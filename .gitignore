@@ -1,0 +1,7 @@
+bin/
+obj/
+*.suo
+*.user
+.vs/
+.DS_Store
+path/to/
